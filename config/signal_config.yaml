@@ -1,0 +1,24 @@
+# SN8 Signal Agent Config
+
+taoshi:
+  api_key: "tao-b3dd48a1-132e-4ba1-8639-b2f7095444fc:5d30487b"
+  base_url: "https://api.taoshi.io"
+  timeout: 30
+
+signals:
+  timeframe: "1h"  # 1h, 4h, 1d
+  confidence_threshold: 0.7
+  pairs: ["BTC/USD", "ETH/USD"]
+
+risk_management:
+  max_drawdown_alert: 0.05  # 5%
+  volatility_filter: true
+
+telegram:
+  bot_token: ""      # Später füllen
+  channel_id: ""     # Später füllen
+  admin_chat: ""     # Später füllen
+
+logging:
+  level: INFO
+  file: "logs/signals.log"

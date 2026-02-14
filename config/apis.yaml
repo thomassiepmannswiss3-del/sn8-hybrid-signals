@@ -1,0 +1,37 @@
+# Multi-Source API Config - PRODUCTION
+# NOTE: API keys should be set via environment variables
+
+sn8:
+  weight: 0.35
+  enabled: true
+  # taostats_key: Set via TAOSTATS_KEY env var
+
+xai:
+  # api_key: Set via XAI_API_KEY env var
+  model: "grok-2-latest"
+  weight: 0.25
+  enabled: true
+
+crunchdao:
+  # api_key: Set via CRUNCHDAO_API_KEY env var
+  weight: 0.20
+  enabled: true
+  tournament: "crypto"
+
+apify:
+  # api_key: Set via APIFY_API_KEY env var
+  weight: 0.15
+  enabled: true
+  actors:
+    - "blockchain-transactions"
+    - "twitter-crypto-sentiment"
+
+chutes:
+  enabled: false
+  weight: 0.05
+
+# Signal Kombination
+consensus:
+  threshold: 0.6
+  min_sources: 2
+  confidence_boost_aligned: 1.2

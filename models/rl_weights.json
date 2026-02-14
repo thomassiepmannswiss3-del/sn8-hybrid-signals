@@ -1,0 +1,130 @@
+{
+  "params": {
+    "coinbase": {
+      "alpha": 10,
+      "beta": 5,
+      "reward_sum": 0
+    },
+    "sn8": {
+      "alpha": 10,
+      "beta": 5,
+      "reward_sum": 0
+    },
+    "vanta": {
+      "alpha": 10,
+      "beta": 5,
+      "reward_sum": 0
+    }
+  },
+  "history": [
+    {
+      "timestamp": "2026-02-14T21:24:38.225755+00:00",
+      "sources": {
+        "coinbase": {
+          "signal": "NEUTRAL",
+          "confidence": 0.5333333333333333,
+          "indicators": {
+            "rsi": 63.31,
+            "trend": "UP",
+            "macd_hist": -39.3916
+          },
+          "price": 70016.54,
+          "weight": 0.4340921245222405
+        },
+        "sn8": {
+          "signal": "SHORT",
+          "confidence": 1.0133333333333332,
+          "weight": 0.3080654279469875
+        },
+        "vanta": {
+          "signal": "NEUTRAL",
+          "confidence": 0.5333333333333333,
+          "stats": {
+            "recent_long": 24,
+            "recent_short": 26,
+            "total_analyzed": 50,
+            "avg_price": 70153.56
+          },
+          "weight": 0.25784244753077196
+        }
+      },
+      "final_signal": "SHORT",
+      "confidence": 0.31,
+      "outcome": null,
+      "price_at_signal": 70016.54
+    },
+    {
+      "timestamp": "2026-02-14T21:25:38.603094+00:00",
+      "sources": {
+        "coinbase": {
+          "signal": "NEUTRAL",
+          "confidence": 0.5333333333333333,
+          "indicators": {
+            "rsi": 62.36,
+            "trend": "UP",
+            "macd_hist": -43.3166
+          },
+          "price": 69955.01,
+          "weight": 0.374620235719066
+        },
+        "sn8": {
+          "signal": "SHORT",
+          "confidence": 1.0133333333333332,
+          "weight": 0.305550596155955
+        },
+        "vanta": {
+          "signal": "NEUTRAL",
+          "confidence": 0.5333333333333333,
+          "stats": {
+            "recent_long": 24,
+            "recent_short": 26,
+            "total_analyzed": 50,
+            "avg_price": 70153.56
+          },
+          "weight": 0.319829168124979
+        }
+      },
+      "final_signal": "SHORT",
+      "confidence": 0.31,
+      "outcome": null,
+      "price_at_signal": 69955.01
+    },
+    {
+      "timestamp": "2026-02-14T21:28:51.586612+00:00",
+      "sources": {
+        "coinbase": {
+          "signal": "NEUTRAL",
+          "confidence": 0.5333333333333333,
+          "indicators": {
+            "rsi": 63.18,
+            "trend": "UP",
+            "macd_hist": -40.1284
+          },
+          "price": 70004.99,
+          "weight": 0.2849184792644742
+        },
+        "sn8": {
+          "signal": "SHORT",
+          "confidence": 1.0133333333333332,
+          "weight": 0.39913388928988713
+        },
+        "vanta": {
+          "signal": "NEUTRAL",
+          "confidence": 0.5333333333333333,
+          "stats": {
+            "recent_long": 24,
+            "recent_short": 26,
+            "total_analyzed": 50,
+            "avg_price": 70153.56
+          },
+          "weight": 0.3159476314456387
+        }
+      },
+      "final_signal": "SHORT",
+      "confidence": 0.4,
+      "outcome": null,
+      "price_at_signal": 70004.99
+    }
+  ],
+  "updated": "2026-02-14T21:28:51.586756+00:00"
+}

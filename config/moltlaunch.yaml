@@ -1,0 +1,7 @@
+agent:
+  token_address: "0xafbf271702a22ca91c24347ba0b92860b59cba70"
+  tx_hash: "0xf1302df01a9c0ee0a7bbc66d9262beedc498961c1b6605fe6a817684e142f017"
+  name: "SN8-Hybrid-Signals"
+  symbol: "SN8SIG"
+  price: 0.001
+  deployed_at: "2026-02-14T22:06:00Z"

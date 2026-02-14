@@ -1,0 +1,10 @@
+# Telegram Bot Config
+# Set BOT_TOKEN and CHAT_ID via environment variables
+bot:
+  enabled: true
+  min_confidence: 0.5
+  
+notifications:
+  signals: true
+  errors: true
+  daily_summary: true
